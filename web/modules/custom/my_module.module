@@ -1,0 +1,24 @@
+<?php
+
+use Drupal\Core\Datetime\DrupalDateTime;
+use Drupal\node\NodeInterface;
+
+/**
+ * Заповнює поле valid_to на +1 рік від valid_from при збереженні ноди.
+ */
+function my_module_node_presave(NodeInterface $node) {
+  // Перевіряємо потрібний тип контенту.
+  if ($node->bundle() === 'vacation_certificate') {
+    // Беремо дату valid_from.
+    $from_val = $node->get('field_valid_from')->value;
+
+    if ($from_val) {
+      // Створюємо обʼєкт дати.
+      $date = DrupalDateTime::createFromFormat('Y-m-d\TH:i:s', $from_val);
+      // Додаємо 1 рік.
+      $date->modify('+1 year');
+      // Форматуємо у ISO 8601 для поля DateTime.
+      $node->set('field_valid_to', $date->format('Y-m-d\TH:i:s'));
+    }
+  }
+}

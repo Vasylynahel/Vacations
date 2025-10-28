@@ -26,6 +26,7 @@
         "drupal/devel": "^5.4",
         "drupal/eca": "^3",
         "drupal/eca_development": "^3.0",
+        "drupal/eca_misc": "^3.0",
         "drupal/queue_ui": "^3.2",
         "drupal/token": "^1.16",
         "drupal/token_filter": "^2.2",
@@ -33,7 +34,8 @@
         "drupal/views_aggregator": "^2.1",
         "drupal/views_simple_math_field": "^3.0",
         "drupal/workflow": "^2.1",
-        "drush/drush": "^13.6"
+        "drush/drush": "^13.6",
+        "makinacorpus/drupal-udate": "^1.0"
     },
     "conflict": {
         "drupal/drupal": "*"

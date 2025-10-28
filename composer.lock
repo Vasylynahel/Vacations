@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "26970e049171929e447c592625b84603",
+    "content-hash": "1a861f93bdd631290ddc291edafbf9a0",
     "packages": [
         {
             "name": "andileco/eval-math",
@@ -2042,17 +2042,17 @@
         },
         {
             "name": "drupal/eca",
-            "version": "3.0.3",
+            "version": "3.0.6",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/eca.git",
-                "reference": "3.0.3"
+                "reference": "3.0.6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/eca-3.0.3.zip",
-                "reference": "3.0.3",
-                "shasum": "764d9ce999cced47e6c3e774aafd1cd96d2b2956"
+                "url": "https://ftp.drupal.org/files/projects/eca-3.0.6.zip",
+                "reference": "3.0.6",
+                "shasum": "fd3360ec0ea8bb843404c05515baa32fab69aa80"
             },
             "require": {
                 "dragonmantank/cron-expression": "^3.1",
@@ -2078,8 +2078,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "3.0.3",
-                    "datestamp": "1757505170",
+                    "version": "3.0.6",
+                    "datestamp": "1761318911",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -2155,18 +2155,60 @@
             }
         },
         {
+            "name": "drupal/eca_misc",
+            "version": "3.0.6",
+            "require": {
+                "drupal/core": "^11.2",
+                "drupal/eca": "*"
+            },
+            "type": "metapackage",
+            "extra": {
+                "drupal": {
+                    "version": "3.0.6",
+                    "datestamp": "1761318911",
+                    "security-coverage": {
+                        "status": "covered",
+                        "message": "Covered by Drupal's security advisory policy"
+                    }
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "boromino",
+                    "homepage": "https://www.drupal.org/user/859722"
+                },
+                {
+                    "name": "danielspeicher",
+                    "homepage": "https://www.drupal.org/user/3621778"
+                },
+                {
+                    "name": "jurgenhaas",
+                    "homepage": "https://www.drupal.org/user/168924"
+                }
+            ],
+            "description": "Miscellaneous events and conditions from Drupal core and the kernel.",
+            "homepage": "https://www.drupal.org/project/eca",
+            "support": {
+                "source": "https://git.drupalcode.org/project/eca"
+            }
+        },
+        {
             "name": "drupal/modeler_api",
-            "version": "1.0.2",
+            "version": "1.0.4",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/modeler_api.git",
-                "reference": "1.0.2"
+                "reference": "1.0.4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/modeler_api-1.0.2.zip",
-                "reference": "1.0.2",
-                "shasum": "852decdaf28b463381dc1f2973490f148372b48a"
+                "url": "https://ftp.drupal.org/files/projects/modeler_api-1.0.4.zip",
+                "reference": "1.0.4",
+                "shasum": "765105fe1e475c068f9a05674f20b87b19406189"
             },
             "require": {
                 "drupal/core": "^10.4 || ^11"
@@ -2174,8 +2216,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "1.0.2",
-                    "datestamp": "1755009470",
+                    "version": "1.0.4",
+                    "datestamp": "1761319262",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -3466,6 +3508,43 @@
                 }
             ],
             "time": "2025-05-20T12:55:37+00:00"
+        },
+        {
+            "name": "makinacorpus/drupal-udate",
+            "version": "1.0.14",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/makinacorpus/drupal-udate.git",
+                "reference": "40b5d5e185bb65d5b39ae7baec5b946ba58d891c"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/makinacorpus/drupal-udate/zipball/40b5d5e185bb65d5b39ae7baec5b946ba58d891c",
+                "reference": "40b5d5e185bb65d5b39ae7baec5b946ba58d891c",
+                "shasum": ""
+            },
+            "type": "drupal-module",
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-2"
+            ],
+            "authors": [
+                {
+                    "name": "Pierre Rineau",
+                    "email": "pierre.rineau@makina-corpus.com"
+                },
+                {
+                    "name": "Makina Corpus",
+                    "homepage": "http://makina-corpus.com"
+                }
+            ],
+            "description": "Drupal microscopic date field module.",
+            "homepage": "http://github.com/makinacorpus/drupal-udate",
+            "support": {
+                "issues": "https://github.com/makinacorpus/drupal-udate/issues",
+                "source": "https://github.com/makinacorpus/drupal-udate/tree/1.0.14"
+            },
+            "time": "2019-11-20T09:14:02+00:00"
         },
         {
             "name": "masterminds/html5",
@@ -7496,28 +7575,28 @@
         },
         {
             "name": "webmozart/assert",
-            "version": "1.11.0",
+            "version": "1.12.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/webmozarts/assert.git",
-                "reference": "11cb2199493b2f8a3b53e7f19068fc6aac760991"
+                "reference": "541057574806f942c94662b817a50f63f7345360"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/webmozarts/assert/zipball/11cb2199493b2f8a3b53e7f19068fc6aac760991",
-                "reference": "11cb2199493b2f8a3b53e7f19068fc6aac760991",
+                "url": "https://api.github.com/repos/webmozarts/assert/zipball/541057574806f942c94662b817a50f63f7345360",
+                "reference": "541057574806f942c94662b817a50f63f7345360",
                 "shasum": ""
             },
             "require": {
                 "ext-ctype": "*",
+                "ext-date": "*",
+                "ext-filter": "*",
                 "php": "^7.2 || ^8.0"
             },
-            "conflict": {
-                "phpstan/phpstan": "<0.12.20",
-                "vimeo/psalm": "<4.6.1 || 4.6.2"
-            },
-            "require-dev": {
-                "phpunit/phpunit": "^8.5.13"
+            "suggest": {
+                "ext-intl": "",
+                "ext-simplexml": "",
+                "ext-spl": ""
             },
             "type": "library",
             "extra": {
@@ -7548,9 +7627,9 @@
             ],
             "support": {
                 "issues": "https://github.com/webmozarts/assert/issues",
-                "source": "https://github.com/webmozarts/assert/tree/1.11.0"
+                "source": "https://github.com/webmozarts/assert/tree/1.12.0"
             },
-            "time": "2022-06-03T18:03:27+00:00"
+            "time": "2025-10-20T12:43:39+00:00"
         }
     ],
     "packages-dev": [],
